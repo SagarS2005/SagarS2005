@@ -20,7 +20,7 @@ MCA student and full-stack developer who enjoys building **production-style back
 | 🎓 **Previous** | BCA — Pt. Ravishankar Shukla University, Raipur *(2022 – 2025)* |
 | 📍 **Location** | Raipur, Chhattisgarh, India |
 | 💼 **Focus** | Backend development · REST APIs · Authentication · MERN stack |
-| 🧩 **DSA** | 150+ problems solved in Java across coding platforms |
+| 🧩 **DSA** | 185+ problems solved in Java across coding platforms |
 | 🎯 **Looking for** | Backend / Full-Stack internship opportunities |
  
 ---
